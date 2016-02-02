@@ -7,6 +7,7 @@ http://jobview.monster.com/Principal-Data-Scientist-Job-Palo-Alto-CA-US-16308680
 https://alliancedata.taleo.net/careersection/conversant/jobdetail.ftl?job=212205&__jbsrc=10F1D22D-DBBB-414E-9E56-9AC6D0F4EBAD
 
 For after 5-7 years later
+
 http://jobview.monster.com/SOFTWARE-ENGINEER-Job-Green-Bay-WI-US-162768686.aspx?mescoid=1500127001001&jobPosition=11
 
 http://www.indeed.com/cmp/DATAMYX/jobs/Software-Developer-25926647bf4994ea?sjdu=QwrRXKrqZ3CNX5W-O9jEvRFd8FQI4DEv5V74lSpSnHbpJUyJJuJx_BbiK-77w6oVkARNRO4k3zIfvJFdyg2tIQ
